@@ -1,4 +1,4 @@
-<h1 align="left">Welcome!</h1>
+<h1 align="left">Welcome </h1>
 
 <p align="left">
   <img src="duck.gif" alt="Cute duck" />
@@ -7,7 +7,7 @@
 <h3 align="left">About Me</h3>
 
 <p align="left">
-  Krane Apps — Sept 2025-26<br>
+  Krane Apps <br>
   Fellow - Internet Archive / OpenLibrary
 </p>
 
